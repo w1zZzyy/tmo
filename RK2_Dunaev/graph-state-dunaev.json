@@ -1,0 +1,2045 @@
+{
+  "login": "Денис (a5c2318a-75b9-47b2-9969-8c961c97905f)",
+  "graphState": [
+    {
+      "id": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Обучение с учителем"
+        }
+      },
+      "edges": [
+        "c4c750f5-66eb-4250-85db-848cde3585a3",
+        "795abe83-651a-4fd2-99bd-06857e60dc31",
+        "75a630a3-5144-483e-ad73-630ac6722611",
+        "d9f70f77-ecb0-4175-8364-467cbf150445"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Данные"
+        }
+      },
+      "edges": [
+        "c4c750f5-66eb-4250-85db-848cde3585a3",
+        "f12b7739-7aaf-4ed9-9bb3-2b03e9f4ed65",
+        "742d35ac-95b4-4403-b898-308d912645f4",
+        "9ff533f9-a482-4f15-832f-264ea2a13c1c",
+        "08572f6f-13ce-4c31-be92-a167de95c3e1"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "f29524fe-0d34-412d-8063-45448081216b",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Объект"
+        }
+      },
+      "edges": [
+        "08572f6f-13ce-4c31-be92-a167de95c3e1",
+        "bfc8dfb1-286e-4fb3-9ef7-88f0bda21046"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "6e5fbb8f-a008-4ff6-b2c9-46162674c9bc",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Признаки (числовые / категориальные / текстовые)"
+        }
+      },
+      "edges": [
+        "e0d5ff39-0468-487f-930c-91f64363b9d4"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Вектор признаков"
+        }
+      },
+      "edges": [
+        "bfc8dfb1-286e-4fb3-9ef7-88f0bda21046",
+        "e0d5ff39-0468-487f-930c-91f64363b9d4",
+        "48353db2-be13-4cb1-9140-fbabee391cc7"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "852e8ee9-cbe5-4958-ac36-c7e1704c9009",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Целевая переменная (метка)"
+        }
+      },
+      "edges": [
+        "9ff533f9-a482-4f15-832f-264ea2a13c1c",
+        "5c0d569a-061c-4088-bb9c-074b116875c7"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Обучающая выборка"
+        }
+      },
+      "edges": [
+        "f12b7739-7aaf-4ed9-9bb3-2b03e9f4ed65",
+        "48353db2-be13-4cb1-9140-fbabee391cc7",
+        "5c0d569a-061c-4088-bb9c-074b116875c7"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "b2eaec26-ea46-4077-afc4-24b5f9aeb2ed",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Тестовая выборка"
+        }
+      },
+      "edges": [
+        "742d35ac-95b4-4403-b898-308d912645f4",
+        "832d40b6-224c-4b46-9963-7700e6c86cf0"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "27f62ed0-386f-4b4f-8a6b-a6016458b022",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Кросс-валидация"
+        }
+      },
+      "edges": [
+        "832d40b6-224c-4b46-9963-7700e6c86cf0"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "df03c2bd-00ea-42c2-b607-59a563817404",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Типы задач"
+        }
+      },
+      "edges": [
+        "795abe83-651a-4fd2-99bd-06857e60dc31",
+        "d1222f39-8b60-4e57-9eaa-e3390944a7e6",
+        "ef56f905-e73a-4532-bbb2-4ec9ee305dca"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "6f6b4918-16fe-4c10-9c84-7f8bf5bc91f6",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Классификация"
+        }
+      },
+      "edges": [
+        "d1222f39-8b60-4e57-9eaa-e3390944a7e6",
+        "b4c681b4-5970-448b-9ba0-1b75c353bcea"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "c00fd3ee-f587-4741-a6fe-11f53dcfe462",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Регрессия"
+        }
+      },
+      "edges": [
+        "ef56f905-e73a-4532-bbb2-4ec9ee305dca",
+        "2ca6f165-ee0f-4acc-8e3d-3c30a202afb7"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Алгоритмы МО"
+        }
+      },
+      "edges": [
+        "75a630a3-5144-483e-ad73-630ac6722611",
+        "d1b377ee-0e10-4807-8ff1-98e9f69d4ea5",
+        "eb8e2938-3be9-45aa-8763-840712960c42",
+        "c0c4bcb4-3689-42ac-820a-2225babae682",
+        "cb36382e-ddea-41e7-9bca-f703061435a0",
+        "6d395d45-ef88-4841-90c9-1dee5f96c4e0"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "1f685e1d-7733-439d-b640-de133d9f80f6",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Параметры модели"
+        }
+      },
+      "edges": [
+        "d1b377ee-0e10-4807-8ff1-98e9f69d4ea5"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "a97191a1-6a16-4a92-b101-e85aff366527",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Гиперпараметры"
+        }
+      },
+      "edges": [
+        "eb8e2938-3be9-45aa-8763-840712960c42"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Функция потерь"
+        }
+      },
+      "edges": [
+        "c0c4bcb4-3689-42ac-820a-2225babae682",
+        "07a4d893-85b0-4048-a3cb-0f9d70f8b8ca",
+        "42484f73-9c1c-49c5-8ee9-13ce63ca928f"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "6aa32a2c-3722-4fc3-bf6e-fef12295d672",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Среднеквадратичная ошибка"
+        }
+      },
+      "edges": [
+        "07a4d893-85b0-4048-a3cb-0f9d70f8b8ca"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "fa75927a-e5cc-4118-b680-c2fef0144274",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Кросс-энтропия"
+        }
+      },
+      "edges": [
+        "42484f73-9c1c-49c5-8ee9-13ce63ca928f"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Оценка качества"
+        }
+      },
+      "edges": [
+        "d9f70f77-ecb0-4175-8364-467cbf150445",
+        "67e32fc8-472a-4112-b544-67046611507e",
+        "4a5024b6-fde2-456e-a092-262568c7cf83"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "2fd1d28d-50cf-4f00-8ca2-415d8253b724",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Метрики классификации (accuracy, precision, recall, F1)"
+        }
+      },
+      "edges": [
+        "67e32fc8-472a-4112-b544-67046611507e",
+        "b4c681b4-5970-448b-9ba0-1b75c353bcea"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "4986c120-0797-4dae-a1df-5d30e773a63c",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Метрики регрессии (MAE, MSE, R²)"
+        }
+      },
+      "edges": [
+        "4a5024b6-fde2-456e-a092-262568c7cf83",
+        "2ca6f165-ee0f-4acc-8e3d-3c30a202afb7"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "85ae2ae2-ca75-41dc-b992-ef5046c903de",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Переобучение"
+        }
+      },
+      "edges": [
+        "cb36382e-ddea-41e7-9bca-f703061435a0",
+        "0e0ce34c-af67-41e9-849d-5a84f42d28c5"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "09b8e175-49b1-4d79-8ad8-5785f377d940",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Недообучение"
+        }
+      },
+      "edges": [
+        "6d395d45-ef88-4841-90c9-1dee5f96c4e0"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "5a98bdbf-c504-4855-9e8a-c12f91064bf9",
+      "type": "vertex",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "Регуляризация"
+        }
+      },
+      "edges": [
+        "0e0ce34c-af67-41e9-849d-5a84f42d28c5"
+      ],
+      "children": [],
+      "parents": []
+    },
+    {
+      "id": "c4c750f5-66eb-4250-85db-848cde3585a3",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "включает"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+      "target": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+      "directed": true
+    },
+    {
+      "id": "795abe83-651a-4fd2-99bd-06857e60dc31",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "решает типы задач"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+      "target": "df03c2bd-00ea-42c2-b607-59a563817404",
+      "directed": true
+    },
+    {
+      "id": "75a630a3-5144-483e-ad73-630ac6722611",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "применяет"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+      "target": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "directed": true
+    },
+    {
+      "id": "d9f70f77-ecb0-4175-8364-467cbf150445",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "оценивается через"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+      "target": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+      "directed": true
+    },
+    {
+      "id": "f12b7739-7aaf-4ed9-9bb3-2b03e9f4ed65",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "делится на"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+      "target": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+      "directed": true
+    },
+    {
+      "id": "742d35ac-95b4-4403-b898-308d912645f4",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "делится на"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+      "target": "b2eaec26-ea46-4077-afc4-24b5f9aeb2ed",
+      "directed": true
+    },
+    {
+      "id": "9ff533f9-a482-4f15-832f-264ea2a13c1c",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "содержит"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+      "target": "852e8ee9-cbe5-4958-ac36-c7e1704c9009",
+      "directed": true
+    },
+    {
+      "id": "08572f6f-13ce-4c31-be92-a167de95c3e1",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "состоит из"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+      "target": "f29524fe-0d34-412d-8063-45448081216b",
+      "directed": true
+    },
+    {
+      "id": "bfc8dfb1-286e-4fb3-9ef7-88f0bda21046",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "описывается"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "f29524fe-0d34-412d-8063-45448081216b",
+      "target": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+      "directed": true
+    },
+    {
+      "id": "e0d5ff39-0468-487f-930c-91f64363b9d4",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "состоит из"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+      "target": "6e5fbb8f-a008-4ff6-b2c9-46162674c9bc",
+      "directed": true
+    },
+    {
+      "id": "832d40b6-224c-4b46-9963-7700e6c86cf0",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "заменяется / расширяется"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "b2eaec26-ea46-4077-afc4-24b5f9aeb2ed",
+      "target": "27f62ed0-386f-4b4f-8a6b-a6016458b022",
+      "directed": true
+    },
+    {
+      "id": "48353db2-be13-4cb1-9140-fbabee391cc7",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "содержит"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+      "target": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+      "directed": true
+    },
+    {
+      "id": "5c0d569a-061c-4088-bb9c-074b116875c7",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "содержит"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+      "target": "852e8ee9-cbe5-4958-ac36-c7e1704c9009",
+      "directed": true
+    },
+    {
+      "id": "d1222f39-8b60-4e57-9eaa-e3390944a7e6",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "включает"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "df03c2bd-00ea-42c2-b607-59a563817404",
+      "target": "6f6b4918-16fe-4c10-9c84-7f8bf5bc91f6",
+      "directed": true
+    },
+    {
+      "id": "ef56f905-e73a-4532-bbb2-4ec9ee305dca",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "включает"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "df03c2bd-00ea-42c2-b607-59a563817404",
+      "target": "c00fd3ee-f587-4741-a6fe-11f53dcfe462",
+      "directed": true
+    },
+    {
+      "id": "d1b377ee-0e10-4807-8ff1-98e9f69d4ea5",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "настраивает"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "target": "1f685e1d-7733-439d-b640-de133d9f80f6",
+      "directed": true
+    },
+    {
+      "id": "eb8e2938-3be9-45aa-8763-840712960c42",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "имеет"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "target": "a97191a1-6a16-4a92-b101-e85aff366527",
+      "directed": true
+    },
+    {
+      "id": "c0c4bcb4-3689-42ac-820a-2225babae682",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "минимизирует"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "target": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+      "directed": true
+    },
+    {
+      "id": "07a4d893-85b0-4048-a3cb-0f9d70f8b8ca",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "для регрессии"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+      "target": "6aa32a2c-3722-4fc3-bf6e-fef12295d672",
+      "directed": true
+    },
+    {
+      "id": "42484f73-9c1c-49c5-8ee9-13ce63ca928f",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "для классификации"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+      "target": "fa75927a-e5cc-4118-b680-c2fef0144274",
+      "directed": true
+    },
+    {
+      "id": "67e32fc8-472a-4112-b544-67046611507e",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "для классификации"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+      "target": "2fd1d28d-50cf-4f00-8ca2-415d8253b724",
+      "directed": true
+    },
+    {
+      "id": "4a5024b6-fde2-456e-a092-262568c7cf83",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "для регрессии"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+      "target": "4986c120-0797-4dae-a1df-5d30e773a63c",
+      "directed": true
+    },
+    {
+      "id": "b4c681b4-5970-448b-9ba0-1b75c353bcea",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "оценивается"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "6f6b4918-16fe-4c10-9c84-7f8bf5bc91f6",
+      "target": "2fd1d28d-50cf-4f00-8ca2-415d8253b724",
+      "directed": true
+    },
+    {
+      "id": "2ca6f165-ee0f-4acc-8e3d-3c30a202afb7",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "оценивается"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "c00fd3ee-f587-4741-a6fe-11f53dcfe462",
+      "target": "4986c120-0797-4dae-a1df-5d30e773a63c",
+      "directed": true
+    },
+    {
+      "id": "cb36382e-ddea-41e7-9bca-f703061435a0",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "может привести к"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "target": "85ae2ae2-ca75-41dc-b992-ef5046c903de",
+      "directed": true
+    },
+    {
+      "id": "6d395d45-ef88-4841-90c9-1dee5f96c4e0",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "может привести к"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+      "target": "09b8e175-49b1-4d79-8ad8-5785f377d940",
+      "directed": true
+    },
+    {
+      "id": "0e0ce34c-af67-41e9-849d-5a84f42d28c5",
+      "type": "edge",
+      "attributes": {
+        "name": {
+          "type": "string",
+          "system": false,
+          "value": "устраняется с помощью"
+        }
+      },
+      "edges": [],
+      "children": [],
+      "parents": [],
+      "source": "85ae2ae2-ca75-41dc-b992-ef5046c903de",
+      "target": "5a98bdbf-c504-4855-9e8a-c12f91064bf9",
+      "directed": true
+    }
+  ],
+  "actionLog": [
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590004000
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Обучение с учителем"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590008000
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Данные"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590013200
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "f29524fe-0d34-412d-8063-45448081216b",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Объект"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590018400
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "6e5fbb8f-a008-4ff6-b2c9-46162674c9bc",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Признаки (числовые / категориальные / текстовые)"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590023600
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Вектор признаков"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590028800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "852e8ee9-cbe5-4958-ac36-c7e1704c9009",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Целевая переменная (метка)"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590034000
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Обучающая выборка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590039200
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "b2eaec26-ea46-4077-afc4-24b5f9aeb2ed",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Тестовая выборка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590044400
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "27f62ed0-386f-4b4f-8a6b-a6016458b022",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Кросс-валидация"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590049600
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "df03c2bd-00ea-42c2-b607-59a563817404",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Типы задач"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590054800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "6f6b4918-16fe-4c10-9c84-7f8bf5bc91f6",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Классификация"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590060000
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "c00fd3ee-f587-4741-a6fe-11f53dcfe462",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Регрессия"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590065200
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Алгоритмы МО"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590070400
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "1f685e1d-7733-439d-b640-de133d9f80f6",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Параметры модели"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590075600
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "a97191a1-6a16-4a92-b101-e85aff366527",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Гиперпараметры"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590080800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Функция потерь"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590086000
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "6aa32a2c-3722-4fc3-bf6e-fef12295d672",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Среднеквадратичная ошибка"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590091200
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "fa75927a-e5cc-4118-b680-c2fef0144274",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Кросс-энтропия"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590096400
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Оценка качества"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590101600
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "2fd1d28d-50cf-4f00-8ca2-415d8253b724",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Метрики классификации (accuracy, precision, recall, F1)"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590106800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "4986c120-0797-4dae-a1df-5d30e773a63c",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Метрики регрессии (MAE, MSE, R²)"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590112000
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "85ae2ae2-ca75-41dc-b992-ef5046c903de",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Переобучение"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590117200
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "09b8e175-49b1-4d79-8ad8-5785f377d940",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Недообучение"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590122400
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "5a98bdbf-c504-4855-9e8a-c12f91064bf9",
+        "type": "vertex",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "Регуляризация"
+          }
+        },
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590127600
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590132800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "c4c750f5-66eb-4250-85db-848cde3585a3",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "включает"
+          }
+        },
+        "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+        "target": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590136800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590142300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "795abe83-651a-4fd2-99bd-06857e60dc31",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "решает типы задач"
+          }
+        },
+        "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+        "target": "df03c2bd-00ea-42c2-b607-59a563817404",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590146300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590151800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "75a630a3-5144-483e-ad73-630ac6722611",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "применяет"
+          }
+        },
+        "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+        "target": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590155800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590161300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "d9f70f77-ecb0-4175-8364-467cbf150445",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "оценивается через"
+          }
+        },
+        "source": "605043ef-120a-4af7-87c8-833ec5ef34a9",
+        "target": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590165300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590170800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "f12b7739-7aaf-4ed9-9bb3-2b03e9f4ed65",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "делится на"
+          }
+        },
+        "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+        "target": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590174800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590180300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "742d35ac-95b4-4403-b898-308d912645f4",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "делится на"
+          }
+        },
+        "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+        "target": "b2eaec26-ea46-4077-afc4-24b5f9aeb2ed",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590184300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590189800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "9ff533f9-a482-4f15-832f-264ea2a13c1c",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "содержит"
+          }
+        },
+        "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+        "target": "852e8ee9-cbe5-4958-ac36-c7e1704c9009",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590193800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590199300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "08572f6f-13ce-4c31-be92-a167de95c3e1",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "состоит из"
+          }
+        },
+        "source": "62e10276-8e6f-45c5-9568-eca2e6bbe7c4",
+        "target": "f29524fe-0d34-412d-8063-45448081216b",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590203300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590208800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "bfc8dfb1-286e-4fb3-9ef7-88f0bda21046",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "описывается"
+          }
+        },
+        "source": "f29524fe-0d34-412d-8063-45448081216b",
+        "target": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590212800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590218300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "e0d5ff39-0468-487f-930c-91f64363b9d4",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "состоит из"
+          }
+        },
+        "source": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+        "target": "6e5fbb8f-a008-4ff6-b2c9-46162674c9bc",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590222300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590227800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "832d40b6-224c-4b46-9963-7700e6c86cf0",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "заменяется / расширяется"
+          }
+        },
+        "source": "b2eaec26-ea46-4077-afc4-24b5f9aeb2ed",
+        "target": "27f62ed0-386f-4b4f-8a6b-a6016458b022",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590231800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590237300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "48353db2-be13-4cb1-9140-fbabee391cc7",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "содержит"
+          }
+        },
+        "source": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+        "target": "335fc6a3-624f-4368-9d20-ab39457a8cbe",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590241300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590246800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "5c0d569a-061c-4088-bb9c-074b116875c7",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "содержит"
+          }
+        },
+        "source": "049f591f-def3-4ea8-955e-b5eddb2e0369",
+        "target": "852e8ee9-cbe5-4958-ac36-c7e1704c9009",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590250800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590256300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "d1222f39-8b60-4e57-9eaa-e3390944a7e6",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "включает"
+          }
+        },
+        "source": "df03c2bd-00ea-42c2-b607-59a563817404",
+        "target": "6f6b4918-16fe-4c10-9c84-7f8bf5bc91f6",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590260300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590265800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "ef56f905-e73a-4532-bbb2-4ec9ee305dca",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "включает"
+          }
+        },
+        "source": "df03c2bd-00ea-42c2-b607-59a563817404",
+        "target": "c00fd3ee-f587-4741-a6fe-11f53dcfe462",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590269800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590275300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "d1b377ee-0e10-4807-8ff1-98e9f69d4ea5",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "настраивает"
+          }
+        },
+        "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "target": "1f685e1d-7733-439d-b640-de133d9f80f6",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590279300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590284800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "eb8e2938-3be9-45aa-8763-840712960c42",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "имеет"
+          }
+        },
+        "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "target": "a97191a1-6a16-4a92-b101-e85aff366527",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590288800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590294300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "c0c4bcb4-3689-42ac-820a-2225babae682",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "минимизирует"
+          }
+        },
+        "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "target": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590298300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590303800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "07a4d893-85b0-4048-a3cb-0f9d70f8b8ca",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "для регрессии"
+          }
+        },
+        "source": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+        "target": "6aa32a2c-3722-4fc3-bf6e-fef12295d672",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590307800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590313300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "42484f73-9c1c-49c5-8ee9-13ce63ca928f",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "для классификации"
+          }
+        },
+        "source": "18eaf5a9-8e51-41de-8f7b-f8c9cc7615b8",
+        "target": "fa75927a-e5cc-4118-b680-c2fef0144274",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590317300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590322800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "67e32fc8-472a-4112-b544-67046611507e",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "для классификации"
+          }
+        },
+        "source": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+        "target": "2fd1d28d-50cf-4f00-8ca2-415d8253b724",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590326800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590332300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "4a5024b6-fde2-456e-a092-262568c7cf83",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "для регрессии"
+          }
+        },
+        "source": "58ff9cb2-bd00-4e9c-852c-99dff1d0dc1d",
+        "target": "4986c120-0797-4dae-a1df-5d30e773a63c",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590336300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590341800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "b4c681b4-5970-448b-9ba0-1b75c353bcea",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "оценивается"
+          }
+        },
+        "source": "6f6b4918-16fe-4c10-9c84-7f8bf5bc91f6",
+        "target": "2fd1d28d-50cf-4f00-8ca2-415d8253b724",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590345800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590351300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "2ca6f165-ee0f-4acc-8e3d-3c30a202afb7",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "оценивается"
+          }
+        },
+        "source": "c00fd3ee-f587-4741-a6fe-11f53dcfe462",
+        "target": "4986c120-0797-4dae-a1df-5d30e773a63c",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590355300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590360800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "cb36382e-ddea-41e7-9bca-f703061435a0",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "может привести к"
+          }
+        },
+        "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "target": "85ae2ae2-ca75-41dc-b992-ef5046c903de",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590364800
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590370300
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "6d395d45-ef88-4841-90c9-1dee5f96c4e0",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "может привести к"
+          }
+        },
+        "source": "78dfa492-873e-44e2-bec5-c9bc6f7ad5bc",
+        "target": "09b8e175-49b1-4d79-8ad8-5785f377d940",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590374300
+    },
+    {
+      "name": "select-editor-tab",
+      "payload": {
+        "tabId": "create"
+      },
+      "timestamp": 1778590379800
+    },
+    {
+      "name": "create-element",
+      "payload": {
+        "id": "0e0ce34c-af67-41e9-849d-5a84f42d28c5",
+        "type": "edge",
+        "attributes": {
+          "name": {
+            "type": "string",
+            "system": false,
+            "value": "устраняется с помощью"
+          }
+        },
+        "source": "85ae2ae2-ca75-41dc-b992-ef5046c903de",
+        "target": "5a98bdbf-c504-4855-9e8a-c12f91064bf9",
+        "directed": true,
+        "children": [],
+        "parents": []
+      },
+      "timestamp": 1778590383800
+    },
+    {
+      "name": "zoom-graph",
+      "payload": {
+        "zoom": 0.75,
+        "pan": {
+          "x": -100,
+          "y": -90
+        }
+      },
+      "timestamp": 1778590389300
+    },
+    {
+      "name": "pan-graph",
+      "payload": {
+        "pan": {
+          "x": -140,
+          "y": -110
+        }
+      },
+      "timestamp": 1778590393300
+    }
+  ]
+}

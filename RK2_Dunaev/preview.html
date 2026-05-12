@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Просмотр концептуальной карты</title>
+<script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #1a1a2e; color: #eee; display: flex; flex-direction: column; height: 100vh; }
+  header { padding: 8px 16px; background: #16213e; border-bottom: 1px solid #0f3460; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  header h1 { font-size: 14px; color: #e94560; }
+  #stats { font-size: 12px; color: #7ec8e3; margin-left: auto; }
+  button { background: #0f3460; color: #fff; border: 1px solid #7ec8e3; border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 12px; }
+  button:hover { background: #7ec8e3; color: #000; }
+  #cy { flex: 1; }
+  #msg { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%);
+         background: #16213e; border: 1px solid #0f3460; padding: 30px 40px;
+         border-radius: 10px; text-align: center; font-size: 15px; z-index: 10; }
+  #msg input[type=file] { margin-top: 14px; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Концептуальная карта — Обучение с учителем</h1>
+  <span id="login-label"></span>
+  <span id="stats"></span>
+  <button onclick="reLayout()">Перестроить</button>
+  <button onclick="fitAll()">По размеру</button>
+</header>
+<div id="cy"></div>
+<div id="msg">
+  <div>📂 Выбери файл <b>graph-state-gavrilov.json</b></div>
+  <input type="file" accept=".json" onchange="loadFile(this)">
+</div>
+
+<script>
+let cy = null;
+
+function loadFile(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const data = JSON.parse(e.target.result);
+      renderGraph(data);
+      document.getElementById('msg').style.display = 'none';
+      document.getElementById('login-label').textContent = 'Логин: ' + (data.login || '—');
+    } catch(err) {
+      alert('Ошибка: ' + err.message);
+    }
+  };
+  reader.readAsText(file);
+}
+
+function renderGraph(data) {
+  const elements = data.graphState || [];
+  const nodes = elements.filter(e => e.type === 'vertex');
+  const edges = elements.filter(e => e.type === 'edge');
+
+  document.getElementById('stats').textContent =
+    `Узлов: ${nodes.length}  |  Рёбер: ${edges.length}`;
+
+  // Find root node = most outgoing edges
+  const outCount = {};
+  edges.forEach(e => { outCount[e.source] = (outCount[e.source] || 0) + 1; });
+  const rootId = Object.entries(outCount).sort((a,b) => b[1]-a[1])[0]?.[0];
+
+  const cyNodes = nodes.map(n => ({
+    data: { id: n.id, label: n.attributes?.name?.value || n.id }
+  }));
+  const cyEdges = edges.map(e => ({
+    data: { id: e.id, source: e.source, target: e.target, label: e.attributes?.name?.value || '' }
+  }));
+
+  if (cy) cy.destroy();
+
+  cy = cytoscape({
+    container: document.getElementById('cy'),
+    elements: [...cyNodes, ...cyEdges],
+    style: [
+      {
+        selector: 'node',
+        style: {
+          'background-color': '#0f3460',
+          'border-color': '#e94560',
+          'border-width': 2,
+          'label': 'data(label)',
+          'color': '#fff',
+          'text-valign': 'center',
+          'text-halign': 'center',
+          'font-size': '10px',
+          'text-wrap': 'wrap',
+          'text-max-width': '120px',
+          'width': 'label',
+          'height': 'label',
+          'padding': '10px',
+          'shape': 'roundrectangle'
+        }
+      },
+      {
+        selector: 'edge',
+        style: {
+          'width': 1.5,
+          'line-color': '#7ec8e3',
+          'target-arrow-color': '#7ec8e3',
+          'target-arrow-shape': 'triangle',
+          'curve-style': 'bezier',
+          'label': 'data(label)',
+          'font-size': '8px',
+          'color': '#bbb',
+          'text-background-color': '#1a1a2e',
+          'text-background-opacity': 0.85,
+          'text-background-padding': '2px',
+          'text-rotation': 'autorotate'
+        }
+      },
+      { selector: 'node:selected', style: { 'background-color': '#e94560' } }
+    ],
+    layout: {
+      name: 'breadthfirst',
+      directed: true,
+      roots: rootId ? `#${rootId}` : undefined,
+      spacingFactor: 1.6,
+      avoidOverlap: true,
+      animate: true,
+      animationDuration: 600,
+      padding: 40
+    }
+  });
+}
+
+function reLayout() {
+  if (!cy) return;
+  const outCount = {};
+  cy.edges().forEach(e => { outCount[e.data('source')] = (outCount[e.data('source')] || 0) + 1; });
+  const rootId = Object.entries(outCount).sort((a,b) => b[1]-a[1])[0]?.[0];
+  cy.layout({
+    name: 'breadthfirst',
+    directed: true,
+    roots: rootId ? `#${rootId}` : undefined,
+    spacingFactor: 1.6,
+    avoidOverlap: true,
+    animate: true,
+    animationDuration: 600,
+    padding: 40
+  }).run();
+}
+
+function fitAll() {
+  if (cy) cy.fit(40);
+}
+</script>
+</body>
+</html>
